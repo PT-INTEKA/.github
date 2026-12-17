@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=PT%20Inteka%20Teknologi%20Nusantara&fontSize=34&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Multi-Tenant%20SaaS%20Products%20%7C%20Custom%20Web%20%26%20Digital%20Solutions&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://raw.githubusercontent.com/PT-INTEKA/.github/main/assets/banner.svg" alt="PT Inteka Teknologi Nusantara — Multi-Tenant SaaS Products &amp; Custom Web Solutions" width="100%"/>
 
-</div>
+<br/>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=6AD3F7&center=true&vCenter=true&width=820&lines=PT+Inteka+Teknologi+Nusantara+%E2%80%94+Batam%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Building+Multi-Tenant+SaaS+Platforms+%26+Custom+Web+Solutions;Flagship+Products%3A+Praxia+%26+Tracera;TypeScript+%7C+Angular+%7C+Astro+%7C+Tailwind+CSS+%7C+NestJS+%7C+Supabase+%7C+R2;Company+Profile+%E2%86%92+inteka.pages.dev)](https://inteka.pages.dev)
+[![Website](https://img.shields.io/badge/Website-inteka.pages.dev-18181B?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://inteka.pages.dev)
+[![Email](https://img.shields.io/badge/Email-intekateknologinusantara%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:intekateknologinusantara@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B62_853--4884--7199-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285348847199)
 
 </div>
 
@@ -139,7 +139,5 @@ Interested in custom SaaS development, client websites, or strategic partnership
 <div align="center">
 
 **PT Inteka Teknologi Nusantara · Batam, Indonesia 🇮🇩**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 </div>
